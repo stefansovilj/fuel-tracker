@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-08T10:59:59.760Z",
+  "fetchedAt": "2026-11-15T11:44:05.640Z",
   "source": "https://benzinko.com/server/api/stations/featured",
   "currency": "RSD",
   "stations": [
@@ -12,35 +12,35 @@
           "displayName": "TNG",
           "category": "TNG",
           "price": 118.9,
-          "pricedAt": "2026-11-07T14:02:17"
+          "pricedAt": "2026-11-14T12:51:32"
         },
         {
           "id": 6,
           "displayName": "BMB 95",
           "category": "BENZIN",
           "price": 207,
-          "pricedAt": "2026-11-06T11:58:05"
+          "pricedAt": "2026-11-14T12:51:34"
         },
         {
           "id": 7,
           "displayName": "Evro Dizel",
           "category": "DIZEL",
           "price": 236,
-          "pricedAt": "2026-11-06T11:58:05"
+          "pricedAt": "2026-11-14T12:51:33"
         },
         {
           "id": 8,
           "displayName": "Dizel Plus",
           "category": "DIZEL",
           "price": 253.9,
-          "pricedAt": "2026-11-01T13:50:31"
+          "pricedAt": "2026-11-14T12:51:32"
         },
         {
           "id": 9,
           "displayName": "BMB 95+",
           "category": "BENZIN",
           "price": 238.9,
-          "pricedAt": "2026-10-16T10:28:30"
+          "pricedAt": "2026-11-14T12:51:33"
         }
       ]
     },
@@ -53,42 +53,42 @@
           "displayName": "BMB 95",
           "category": "BENZIN",
           "price": 207,
-          "pricedAt": "2026-10-30T12:21:59"
+          "pricedAt": "2026-11-14T12:49:41"
         },
         {
           "id": 4,
           "displayName": "Evro Dizel",
           "category": "DIZEL",
           "price": 236,
-          "pricedAt": "2026-11-06T11:58:08"
+          "pricedAt": "2026-11-14T12:49:41"
         },
         {
           "id": 5,
           "displayName": "TNG",
           "category": "TNG",
-          "price": 117,
-          "pricedAt": "2026-11-07T14:03:05"
+          "price": 118,
+          "pricedAt": "2026-11-14T12:51:42"
         },
         {
           "id": 10,
           "displayName": "Maxx Dizel",
           "category": "DIZEL",
           "price": 253.9,
-          "pricedAt": "2026-10-19T08:03:35"
+          "pricedAt": "2026-11-14T12:49:40"
         },
         {
           "id": 11,
           "displayName": "Maxx BMB 95",
           "category": "BENZIN",
           "price": 227.9,
-          "pricedAt": "2026-10-16T10:28:37"
+          "pricedAt": "2026-11-14T12:49:40"
         },
         {
           "id": 12,
           "displayName": "Maxx BMB S100",
           "category": "BENZIN",
           "price": 238.9,
-          "pricedAt": "2026-10-19T08:03:35"
+          "pricedAt": "2026-11-14T12:49:40"
         }
       ]
     },
@@ -101,35 +101,35 @@
           "displayName": "BMB 95",
           "category": "BENZIN",
           "price": 207,
-          "pricedAt": "2026-11-06T11:58:14"
+          "pricedAt": "2026-11-14T12:51:23"
         },
         {
           "id": 4,
           "displayName": "Evro Dizel",
           "category": "DIZEL",
           "price": 236,
-          "pricedAt": "2026-11-06T11:58:11"
+          "pricedAt": "2026-11-14T12:51:25"
         },
         {
           "id": 5,
           "displayName": "TNG",
           "category": "TNG",
           "price": 117.9,
-          "pricedAt": "2026-11-07T14:03:15"
+          "pricedAt": "2026-11-14T12:51:22"
         },
         {
           "id": 13,
           "displayName": "Dizel Gold",
           "category": "DIZEL",
           "price": 250.9,
-          "pricedAt": "2026-10-16T10:28:40"
+          "pricedAt": "2026-11-14T12:51:24"
         },
         {
           "id": 14,
           "displayName": "BMB 100",
           "category": "BENZIN",
           "price": 229.9,
-          "pricedAt": "2026-10-16T10:28:42"
+          "pricedAt": "2026-11-14T12:51:22"
         }
       ]
     },
@@ -142,35 +142,35 @@
           "displayName": "GDrive 100",
           "category": "BENZIN",
           "price": 230,
-          "pricedAt": "2026-10-16T10:28:44"
+          "pricedAt": "2026-11-14T12:50:32"
         },
         {
           "id": 2,
           "displayName": "GDrive D",
           "category": "DIZEL",
           "price": 251,
-          "pricedAt": "2026-10-16T10:28:45"
+          "pricedAt": "2026-11-14T12:50:31"
         },
         {
           "id": 3,
           "displayName": "BMB 95",
           "category": "BENZIN",
           "price": 207,
-          "pricedAt": "2026-11-06T11:58:18"
+          "pricedAt": "2026-11-14T12:50:30"
         },
         {
           "id": 4,
           "displayName": "Evro Dizel",
           "category": "DIZEL",
           "price": 236,
-          "pricedAt": "2026-11-06T11:58:18"
+          "pricedAt": "2026-11-14T12:50:30"
         },
         {
           "id": 5,
           "displayName": "TNG",
           "category": "TNG",
-          "price": 117.9,
-          "pricedAt": "2026-11-07T14:03:24"
+          "price": 118.4,
+          "pricedAt": "2026-11-14T12:50:29"
         }
       ]
     },
@@ -183,35 +183,35 @@
           "displayName": "BMB 95",
           "category": "BENZIN",
           "price": 207,
-          "pricedAt": "2026-11-06T11:58:22"
+          "pricedAt": "2026-11-14T12:50:56"
         },
         {
           "id": 5,
           "displayName": "TNG",
           "category": "TNG",
-          "price": 117.9,
-          "pricedAt": "2026-11-07T14:03:29.420929332"
+          "price": 118.9,
+          "pricedAt": "2026-11-14T12:50:54"
         },
         {
           "id": 14,
           "displayName": "BMB 100",
           "category": "BENZIN",
-          "price": 235.9,
-          "pricedAt": "2026-10-16T10:28:49"
+          "price": 236.9,
+          "pricedAt": "2026-11-14T12:50:56"
         },
         {
           "id": 15,
           "displayName": "Evro Dizel",
           "category": "DIZEL",
           "price": 236,
-          "pricedAt": "2026-11-06T11:58:21"
+          "pricedAt": "2026-11-14T12:50:55"
         },
         {
           "id": 16,
           "displayName": "Gold Evro Dizel",
           "category": "DIZEL",
           "price": 252.9,
-          "pricedAt": "2026-10-16T10:28:50"
+          "pricedAt": "2026-11-14T12:50:55"
         }
       ]
     },
@@ -224,35 +224,35 @@
           "displayName": "BMB 95",
           "category": "BENZIN",
           "price": 207,
-          "pricedAt": "2026-11-06T11:58:25"
+          "pricedAt": "2026-11-14T12:51:18"
         },
         {
           "id": 4,
           "displayName": "Evro Dizel",
           "category": "DIZEL",
           "price": 236,
-          "pricedAt": "2026-11-06T11:58:25"
+          "pricedAt": "2026-11-14T12:51:18"
         },
         {
           "id": 5,
           "displayName": "TNG",
           "category": "TNG",
           "price": 116.9,
-          "pricedAt": "2026-11-07T14:02:52"
+          "pricedAt": "2026-11-14T12:51:18"
         },
         {
           "id": 17,
           "displayName": "Expert Dizel",
           "category": "DIZEL",
           "price": 250.9,
-          "pricedAt": "2026-10-16T10:28:54"
+          "pricedAt": "2026-11-14T12:51:17"
         },
         {
           "id": 18,
           "displayName": "Expert BMB",
           "category": "BENZIN",
           "price": 229.9,
-          "pricedAt": "2026-10-16T10:28:54"
+          "pricedAt": "2026-11-14T12:51:17"
         }
       ]
     }
