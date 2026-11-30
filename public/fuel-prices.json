@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T12:39:33.901Z",
+  "fetchedAt": "2026-11-30T14:51:09.030Z",
   "source": "https://benzinko.com/server/api/stations/featured",
   "currency": "RSD",
   "stations": [
@@ -39,8 +39,8 @@
           "id": 9,
           "displayName": "BMB 95+",
           "category": "BENZIN",
-          "price": 232.9,
-          "pricedAt": "2026-11-28T10:21:50.097423187"
+          "price": 233.9,
+          "pricedAt": "2026-11-29T17:29:31.689724249"
         }
       ]
     },
