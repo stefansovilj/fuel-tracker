@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T14:51:09.030Z",
+  "fetchedAt": "2026-12-01T22:10:38.509Z",
   "source": "https://benzinko.com/server/api/stations/featured",
   "currency": "RSD",
   "stations": [
@@ -40,7 +40,7 @@
           "displayName": "BMB 95+",
           "category": "BENZIN",
           "price": 233.9,
-          "pricedAt": "2026-11-29T17:29:31.689724249"
+          "pricedAt": "2026-11-29T17:29:32"
         }
       ]
     },
@@ -114,22 +114,22 @@
           "id": 5,
           "displayName": "TNG",
           "category": "TNG",
-          "price": 117.9,
-          "pricedAt": "2026-11-27T12:01:37"
+          "price": 118.9,
+          "pricedAt": "2026-11-30T22:08:35"
         },
         {
           "id": 13,
           "displayName": "Dizel Gold",
           "category": "DIZEL",
-          "price": 247.9,
-          "pricedAt": "2026-11-28T10:20:01"
+          "price": 246.9,
+          "pricedAt": "2026-11-30T22:08:36.26573069"
         },
         {
           "id": 14,
           "displayName": "BMB 100",
           "category": "BENZIN",
-          "price": 223.9,
-          "pricedAt": "2026-11-28T10:20:00"
+          "price": 225.9,
+          "pricedAt": "2026-11-30T22:08:36"
         }
       ]
     },
